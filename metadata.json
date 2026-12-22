@@ -1,0 +1,6 @@
+{
+  "name": "PulseDesk",
+  "description": "Real-time Forex and Crypto multi-timeframe signal bot, non-repainting strategy backtester, and automated paper-trading terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
